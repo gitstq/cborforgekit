@@ -1,0 +1,11 @@
+{
+  "name": "CborForgeKit",
+  "note": "原名 CborKit 精确名已被占（npm cborkit，TypeScript CBOR 库），改名 CborForgeKit，精确名搜索无命中，目录保留 cborkit；与 BencodeKit 等已有项目功能不重复；本地完成待发布：28/28 测试全过（含全新复制目录复跑，含 RFC 8949 附录 A 向量）；三语 README + MIT；3 条 Angular 提交，无远程、未推送、未用令牌",
+  "progress": 100,
+  "slug": "cborforgekit",
+  "stage": "待发布",
+  "tests_passed": 28,
+  "tests_total": 28,
+  "topic": "CBOR 编解码（RFC 8949：major types、定长/不定长、tag、half float、诊断记法、CLI）",
+  "updated_at": "2026-12-30T12:56:07+08:00"
+}
